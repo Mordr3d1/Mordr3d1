@@ -1,86 +1,100 @@
-<body>
-  <center>
-<h1 align="center">✦ Neon code & midnight runs✦</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=7A5CFF&center=true&vCenter=true&lines=break+it+to+make+it+better;tests+%7C+truth+%7C+trust;assert+truth+%7C+expect+magic;red+tests+%7C+green+lights+%7C+deploy"/>
-</p>
-<br>
-<div align="center">
-  <img src="https://i.pinimg.com/originals/6f/c6/a2/6fc6a21697bfb51e7e8b84574362a020.jpg?nii=t" width="1000px" style="border-radius:20px; opacity:0.9;" />
-</div>
-<br>
-<p align="center">
-  <i>
-  a ghost in the system<br>
-  drifting between bugs and silence
-  </i>
-</p>
-    
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/boundary/hero-static.png">
+  <img src="assets/boundary/hero.gif" alt="Understand, then automate. 이해 — understanding. Engineering skepticism. Tests | truth | trust. QA to SDET. DeadRoots — follow your ghost." width="960">
+</picture>
 
-<h2 align="center">✦ about me ✦</h2>
+## The Observer · 관찰
 
-<div align="center">
-  
-```yaml
-name: Vladimir
-role: QA
-focus: SDET
-interests: writing, aesthetics, game worlds
-state: learning
-Team: 404
-```
+I'm **Vladimir (Mordr3d1)**, a QA practitioner on the path to **SDET** and part of **DeadRoots**.
 
-</div>
+I approach software as a system to investigate: understand its intent, observe what it actually does, and look for the evidence that connects the two.
 
+> **Understand, then automate.**
 
+![Expected / Observed — the distance between intent and behavior is where testing begins.](assets/boundary/discrepancy.svg)
 
-<h2 align="center">✦ stack ✦</h2>
-<p align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54t"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SoapUI-57B6CD?style=for-the-badge&logo=soapui&logoColor=white"/>
-  <br><br>
-  <img src="https://img.shields.io/badge/tools-Git-560bad?style=for-the-badge&logo=git"/>
-  <img src="https://img.shields.io/badge/design-Photoshop-480ca8?style=for-the-badge&logo=adobephotoshop"/>
-</p>
+The hacker mindset, to me, is curiosity with discipline: explore how systems work, respect their boundaries, and use what you learn to make them more reliable. A discrepancy is not just something to report; it is a reason to understand the system better.
 
+## The Method · 검증
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boundary/method-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/boundary/method-light.svg">
+  <img src="assets/boundary/method-light.svg" alt="Observe. Question. Verify. Automate." width="960">
+</picture>
 
-<h2 align="center">✦ current state ✦</h2>
+- **Observe** — examine behavior and establish context.
+- **Question** — challenge assumptions, explore edges and identify missing cases.
+- **Verify** — reproduce findings and gather evidence.
+- **Automate** — turn meaningful, repeatable checks into code.
 
-<p align="center">
-  Learning slowly<br>
-  Learning deeply<br>
-  choosing signal over noise
-</p>
+*break it to make it better*
 
+## Instruments · 도구
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boundary/toolkit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/boundary/toolkit-light.svg">
+  <img src="assets/boundary/toolkit-light.svg" alt="Python — test automation. Git — version control. Postman and SoapUI — API testing." width="960">
+</picture>
 
-<h2 align="center">✦ presence ✦</h2>
+## The Path to SDET · 자동화
 
-<p align="center">
-  <a href="https://github.com/Mordr3d1">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://habr.com/ru/users/Mordr3d1/">
-    <img src="https://img.shields.io/badge/-Habr-65A3BE?style=for-the-badge&logo=habr&logoColor=white"/>
-  </a>
-  <a href="https://stepik.org/users/215794975">
-    <img src="https://img.shields.io/badge/-Stepik-579DF3?style=for-the-badge&logoColor=white"/>
-  </a>
-</p>
+My current learning focus:
 
+- Building reproducible test cases and understanding boundary conditions.
+- Developing Python skills for test automation.
+- Exploring API testing, validation and meaningful assertions.
+- Using Git to keep changes traceable.
 
+I want to understand the behavior behind a check before making it repeatable.
 
-<h2 align="center">✦ aesthetic ✦</h2>
+*Learning slowly, learning deeply.*
 
-<div align="center">
-  <img src="https://i.pinimg.com/originals/8b/22/a9/8b22a993194a81e635ad414676de23ae.jpg" width="320px" style="border-radius:16px;" />
-</div>
+## Agentic Workflow · 조율
 
-<p align="center">
-  <i>no noise — only signal</i>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boundary/agentic-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/boundary/agentic-light.svg">
+  <img src="assets/boundary/agentic-light.svg" alt="Orca IDE — orchestration and monitoring; Codex — software engineering; OpenCode — open-source coding; Hermes — agent workflows. Delegate, observe, verify." width="960">
+</picture>
 
-</center>
-</body>
+I use AI agents to support engineering work, with an emphasis on orchestration, monitoring, and verification of their output.
+
+[Orca IDE](https://orca.dev/) · [Codex](https://openai.com/codex/) · [OpenCode](https://opencode.ai/) · [Hermes Agent](https://github.com/NousResearch/hermes-agent)
+
+*Delegate execution, not judgment.*
+
+## DeadRoots · 소속
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/boundary/deadroots-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/boundary/deadroots-compact.svg">
+  <img src="assets/boundary/deadroots.gif" alt="DeadRoots — AI Harness Lab. Follow your ghost. An organic root becomes a circuit through a red node." width="960">
+</picture>
+
+**DeadRoots / AI Harness Lab** explores how people delegate actions to AI agents and verify their outcomes.
+
+I'm interested in the meeting point of software quality, observable behavior and verifiable automation: understanding not only what a system produces, but why the result can be trusted.
+
+## Beyond the System · 여백
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boundary/beyond-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/boundary/beyond-light.svg">
+  <img src="assets/boundary/beyond-light.svg" alt="Beyond the System — writing, philosophy and worldbuilding." width="960">
+</picture>
+
+Writing, aesthetics, philosophy, and imagined worlds are another way to explore complex systems. Not everything worth understanding can be reduced to a test case.
+
+---
+
+[GitHub](https://github.com/Mordr3d1) · [Habr](https://habr.com/ru/users/Mordr3d1/) · [Stepik](https://stepik.org/users/215794975)
+
+*tests | truth | trust*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/boundary/signature-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/boundary/signature-light.svg">
+  <img src="assets/boundary/signature-light.svg" alt="no noise — only signal" width="960">
+</picture>
