@@ -13,7 +13,7 @@ I approach software as a system to investigate: understand its intent, observe w
 
 ![Expected / Observed — the distance between intent and behavior is where testing begins.](assets/boundary/discrepancy.svg)
 
-The hacker mindset, to me, is curiosity with discipline: explore how systems work, respect their boundaries, and use what you learn to make them more reliable. A discrepancy is not just something to report; it is a reason to understand the system better.
+The qa mindset, to me, is curiosity with discipline: explore how systems work, respect their boundaries, and use what you learn to make them more reliable. A discrepancy is not just something to report; it is a reason to understand the system better.
 
 ## The Method · 검증
 
